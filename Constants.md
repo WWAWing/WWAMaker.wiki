@@ -1,7 +1,7 @@
-# 定数
+# パーツ属性
 
 | 定数名 | タイプ | 値 | 説明 |
-| ---- | ---- | ---- | ---- |
+| ------ | ------ | -- | ---- |
 | OBJECT_NORMAL | number | 0 | 通常物体 |
 | OBJECT_MESSAGE | number | 1 | メッセージ |
 | OBJECT_URLGATE | number | 2 | URLゲート |
@@ -15,18 +15,14 @@
 | OBJECT_RANDOM | number | 16 | ランダム選択 |
 | OBJECT_SELECT | number | 17 | 二者択一 |
 | OBJECT_LOCALGATE | number | 18 | ジャンプゲート |
+| MAP_STREET | number | 0 | 道 |
+| MAP_WALL | number | 1 | 壁 |
+| MAP_LOCALGATE | number | 2 | ジャンプゲート |
+| MAP_URLGATE | number | 4 | URLゲート |
 
 ## 欠番
 
  - OBJECT_DISP_PASS(12) - 用途不明
  - OBJECT_INPUT_PASS(13) - 用途不明
-
-# クラス - ObjectParts
-
-## インスタンス変数
-
-| 変数名 | 参照範囲 | タイプ | 説明 |
-| ---- | ---- | ---- | ---- |
-| imageAnimationNo | - | number | アニメーション用、もう1つの使用イメージの場所 |
-| status | - | Status | モンスターやアイテムのステータス(必要なときにインスタンス化) |
-| movingType | - | number | 動作属性(参照の際は定数で) |
+ - MAP_WORLDGATE(3) - 旧URLゲート？
+ - MAP_ITEMCHECK(5) - アイテムに反応する背景パーツ？
