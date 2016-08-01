@@ -1,7 +1,7 @@
 # パーツ属性
 
 | 定数名 | タイプ | 値 | 説明 |
-| ------ | ------ | -- | ---- |
+| ---- | ---- | ---- | ---- |
 | OBJECT_NORMAL | number | 0 | 通常物体 |
 | OBJECT_MESSAGE | number | 1 | メッセージ |
 | OBJECT_URLGATE | number | 2 | URLゲート |
