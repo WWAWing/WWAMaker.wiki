@@ -19,6 +19,7 @@
 | MAP_WALL | number | 1 | 壁 |
 | MAP_LOCALGATE | number | 2 | ジャンプゲート |
 | MAP_URLGATE | number | 4 | URLゲート |
+| PARTS_PARAMETERS_MAX | number | 10 | パーツのパラメータの最大数 |
 
 ## 欠番
 
