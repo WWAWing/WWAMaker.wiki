@@ -1,3 +1,27 @@
+# WWA Makerクラス(WWAMk)
+
+WWAMkクラスのオブジェクト1つで、マップデータ1つを賄うことができます。将来MDIインターフェイスを実装するためにクラスで実装します。
+
+## インスタンス変数
+
+| 変数名 | 参照範囲 | タイプ | 説明 |
+| ---- | ---- | ---- | ---- |
+| worldName | - | string | ワールド名 |
+| mapCGName | - | string | マップで利用するCGファイル名 |
+| playerX | - | number | 初期プレイヤーX座標 |
+| playerY | - | number | 初期プレイヤーY座標 |
+| gameoverX | - | number | ゲームオーバー時に移動するX座標 |
+| gameoverY | - | number | ゲームオーバー時に移動するY座標 |
+| energyMax | - | number | 生命力の上限 |
+| statusEnergy | - | number | 初期生命力 |
+| statusStrength | - | number | 初期攻撃力 |
+| statusEefence | - | number | 初期防御力 |
+| statusGold | - | number | 初期所持金 |
+| mapWidth | - | number | マップデータのサイズ(1辺の長さ) |
+| objectPartsMax | - | number | 物体パーツの最大数 |
+| mapPartsMax | - | number | 背景パーツの最大数 |
+| systemMessage | - | SystemMessage | システムメッセージ |
+
 # パーツクラス(Parts)
 
 ## インスタンス変数
@@ -30,3 +54,21 @@
 | partsType | - | number | 0:背景, 1:物体 |
 | X | - | number | X座標 |
 | Y | - | number | Y座標 |
+
+# システムメッセージ(SystemMessage)
+
+システムメッセージは、アイテムをクリックした時や所持金が足りない場合に表示されるメッセージのことで、ユーザーが自由に変更することができます。オブジェクト1つで、システムメッセージすべての文字列を賄うことができます。
+
+何も表示したくない場合はBLANKと入力します。また、soundMessage文字列にのみ、ONだと自動で読み込み、OFFで読み込まずにゲーム画面に移行できます。
+
+## インスタンス変数
+
+| 変数名 | 参照範囲 | タイプ | 説明 |
+| ---- | ---- | ---- | ---- |
+| linkMessage | - | string | リンクするときに表示する確認メッセージ |
+| notHaveGoldMessage | - | string | 物を買うときに所持金が足りない場合のメッセージ |
+| notHaveItemMessage | - | string | 物を売るときにアイテムを持っていない場合のメッセージ |
+| useItemMessage | - | string | アイテムを使用するときの確認メッセージ |
+| getClickableItemMessage | - | string | クリック型アイテムを取った時のメッセージ(最初の一度のみ表示) |
+| limitItemMessage | - | string | アイテムがこれ以上持てない時の確認メッセージ |
+| soundMessage | - | string | ゲームスタート時の効果音読み込みの確認メッセージ |
