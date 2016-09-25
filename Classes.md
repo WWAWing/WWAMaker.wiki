@@ -12,6 +12,8 @@ WWAMkクラスのオブジェクト1つで、マップデータ1つを賄うこ�
 | playerY | - | number | 初期プレイヤーY座標 |
 | gameoverX | - | number | ゲームオーバー時に移動するX座標 |
 | gameoverY | - | number | ゲームオーバー時に移動するY座標 |
+| cursorX | - | number | カーソルX座標 |
+| cursorY | - | number | カーソルY座標 |
 | statusEnergyMax | - | number | 生命力の上限 |
 | statusEnergy | - | number | 初期生命力 |
 | statusStrength | - | number | 初期攻撃力 |
