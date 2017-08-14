@@ -1,6 +1,21 @@
 # WWA Makerクラス(WWAMk)
 
-WWAMkクラスのオブジェクト1つで、マップデータ1つを賄うことができます。将来MDIインターフェイスを実装するためにクラスで実装します。
+WWAMkクラスのオブジェクト1つが、WWA Maker1つ分です。WWA Makerの動作で必要になるHTML要素のフックなどが用意されています。
+
+## インスタンス変数
+
+先頭に `_` が付いている変数はprivateになります。オブジェクト外から直接参照することができません。
+
+| 変数名 | 参照範囲 | タイプ | 説明 |
+| ---- | ---- | ---- | ---- |
+| _cvs | private | HTMLCanvasElement | マップ画面のcanvas要素 |
+| _cvsObject | private | HTMLCanvasElement | 物体パーツ一覧画面のcanvas要素 |
+| _cvsBack | private | HTMLCanvasElement | 背景パーツ一覧画面のcanvas要素 |
+| _wwaData | private | WWAData | WWAデータ(下記参照) |
+
+# WWAデータクラス(WWAData)
+
+WWADataクラスのオブジェクトの1つで、WWA Maker上では1つのタブとして扱う事ができます。
 
 ## インスタンス変数
 
@@ -23,6 +38,7 @@ WWAMkクラスのオブジェクト1つで、マップデータ1つを賄うこ�
 | objectPartsMax | - | number | 物体パーツの最大数 |
 | mapPartsMax | - | number | 背景パーツの最大数 |
 | systemMessage | - | SystemMessage | システムメッセージ |
+| _image | private | HTMLImageElement | 画像ファイル |
 
 # パーツクラス(Parts)
 
