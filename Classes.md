@@ -90,3 +90,14 @@ WWADataクラスのオブジェクトの1つで、WWA Maker上では1つのタ�
 | getClickableItemMessage | - | string | クリック型アイテムを取った時のメッセージ(最初の一度のみ表示) |
 | limitItemMessage | - | string | アイテムがこれ以上持てない時の確認メッセージ |
 | soundMessage | - | string | ゲームスタート時の効果音読み込みの確認メッセージ |
+
+# 座標(Coord)
+
+座標は、X座標とY座標からなるクラスです。
+
+## インスタンス変数
+
+| 変数名 | 参照範囲 | タイプ | 説明 |
+| ---- | ---- | ---- | ---- |
+| x | public | number | X座標 |
+| y | public | number | Y座標 |
